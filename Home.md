@@ -1,2 +1,3 @@
 Welcome to the ActiveInferenceCategoryTheory wiki!
 
+How to and whether to move forward with the syllabus will be discussed soon...
